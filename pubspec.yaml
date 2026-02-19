@@ -1,0 +1,38 @@
+name: agenda_quito
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  path_provider: ^2.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  # Herramienta para generar el logo automáticamente
+  flutter_launcher_icons: ^0.13.1
+
+# CONFIGURACIÓN DEL LOGO (Debe estar al mismo nivel que 'flutter:')
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo.png"
+  adaptive_icon_background: "#ffffff"
+  adaptive_icon_foreground: "assets/logo.png"
+
+flutter:
+  uses-material-design: true
+
+  # Los assets deben tener exactamente 2 espacios de sangría respecto a flutter:
+  assets:
+    - assets/fondo.jpg
+    - assets/logo.png
